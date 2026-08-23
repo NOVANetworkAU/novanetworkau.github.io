@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NOVA™ is a creative, welcoming community where friendship, events, projects and fun come together."
+    />
+    <title>NOVA™ | Your Community. Your Space.</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="page-loader" id="page-loader" aria-live="polite" aria-label="Loading NOVA website">
+      <div class="loader-brand">
+        <span class="brand-mark">NOVA</span><span class="brand-tm">™</span>
+      </div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <span id="scroll-progress-bar"></span>
+    </div>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="#home" data-view="home" aria-label="NOVA home">
+          <span class="brand-mark">NOVA</span><span class="brand-tm">™</span>
+        </a>
+
+        <button
+          class="mobile-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+          <a href="#home" data-view="home">Home</a>
+          <a href="#news" data-view="news">News</a>
+          <a href="#community" data-view="community">Community</a>
+          <a href="#rules" data-view="rules">Rules</a>
+          <a href="#about" data-view="about">About</a>
+          <a href="#account" data-view="account" class="account-nav-link hidden">Account</a>
+          <a href="#staff" data-view="staff" class="staff-nav-link hidden">Staff</a>
+          <a href="#account" data-view="account" class="login-nav-link">Login</a>
+          <a href="#account" data-view="account" class="create-account-nav-link nav-cta">Create Account</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="header-logout hidden" id="header-logout">Logout</button>
+          <button type="button" class="user-badge hidden" id="header-user-badge" aria-label="Open account profile">
+            <span class="user-badge-avatar"></span>
+            <span class="user-badge-text"></span>
+          </button>
+          <button class="theme-toggle" type="button" aria-label="Toggle light mode" title="Toggle light mode">
+            <span class="theme-icon" aria-hidden="true">☀</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <div class="view active" data-view="home">
+        <div id="home-view"></div>
+      </div>
+
+      <div class="view" data-view="news">
+        <div id="news-view"></div>
+      </div>
+
+      <div class="view" data-view="community">
+        <div id="community-view"></div>
+      </div>
+
+      <div class="view" data-view="rules">
+        <div id="rules-view"></div>
+      </div>
+
+      <div class="view" data-view="about">
+        <div id="about-view"></div>
+      </div>
+
+      <div class="view" data-view="account">
+        <div id="account-view"></div>
+      </div>
+
+      <div class="view" data-view="staff">
+        <div id="staff-view"></div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="#home" data-view="home" aria-label="NOVA home footer">
+            <span class="brand-mark">NOVA</span><span class="brand-tm">™</span>
+          </a>
+          <p>© 2026 NOVA™</p>
+          <p class="micro-copy">Built for the community</p>
+        </div>
+
+        <div>
+          <h3>Community</h3>
+          <ul>
+            <li><a href="#about" data-view="about">About NOVA™</a></li>
+            <li><a href="#community" data-view="community">Community</a></li>
+            <li><a href="#rules" data-view="rules">Community Rules</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Useful links</h3>
+          <ul>
+            <li><a href="#news" data-view="news">News</a></li>
+            <li><a href="#account" data-view="account">Account</a></li>
+            <li><a href="#home" data-view="home">Home</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
